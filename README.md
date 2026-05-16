@@ -15,14 +15,14 @@
 
 ## 功能
 
-### 剑类刀光（满蓄命中时）
+### 剑类刀光（满攻击指示器命中时）
 
 
 | 攻击方式     | 触发条件                |
 | -------- | ------------------- |
-| **突刺粒子** | 攻击冷却条满 + 疾跑命中       |
-| **斩击粒子** | 攻击冷却条满 + 普通地面命中     |
-| **竖劈粒子** | 攻击冷却条满 + 跳劈（空中下落攻击） |
+| **突刺粒子** | 满攻击指示器 + 疾跑命中       |
+| **斩击粒子** | 满攻击指示器 + 普通地面命中     |
+| **竖劈粒子** | 满攻击指示器 + 跳劈（空中下落攻击） |
 
 
 支持原版剑：**木 / 石 / 铁 / 金 / 钻石 / 下界合金**，各材质有独立粒子配色；附魔武器会有额外光效点缀（如钻石剑 `glow`）。
@@ -70,7 +70,7 @@
 | `runOnClient`        | 客户端本地粒子，仅无 Mod 服务端联机时开（默认 `false`） |
 | `enableBladeLight`   | 是否启用剑类刀光                           |
 | `enableAxeBlood`     | 是否启用斧血液粒子                          |
-| `requireFullCharge`  | 是否仅满蓄触发刀光                          |
+| `requireFullCharge`  | 是否仅在满攻击指示器时触发刀光                          |
 | `useItemTags`        | 是否读取物品标签扩展武器                       |
 | `particleDensity`    | 粒子数量倍率（0.25 ~ 2.0）                 |
 | `tagFallbackPalette` | 仅通过标签加入的武器使用的配色（如 `IRON`）          |
@@ -134,7 +134,7 @@ public static void onBladePost(BladeEffectEvent.Post event) {
 
 公开 API 包：`com.rhineiris.swordlight.api`（`SwordlightApi`、`BladePalette`、`BladeAttackType`、`BladeEffectEvent`）。  
   
-#注明：*代码在开发中借助 AI 助手完成，并由作者审阅后发布。*
+#注明：*部分代码在开发中借助 AI 助手完成，并由作者审阅后发布。*
 
 ## 许可证
 
